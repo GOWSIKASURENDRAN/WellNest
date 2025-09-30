@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WellNest Wellness Theme Variants -->
+    
+    <!-- Calm Theme - For meditation and relaxation -->
+    <style name="Theme.WellNest.Calm" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/colorPrimaryLight</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryLight</item>
+        <item name="colorOnPrimaryContainer">@color/colorPrimaryDark</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorTextPrimary</item>
+    </style>
+    
+    <!-- Energized Theme - For exercise and motivation -->
+    <style name="Theme.WellNest.Energized" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/colorAccent</item>
+        <item name="colorOnPrimary">@color/colorOnAccent</item>
+        <item name="colorPrimaryContainer">@color/colorAccentLight</item>
+        <item name="colorOnPrimaryContainer">@color/colorAccentDark</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorTextPrimary</item>
+    </style>
+    
+    <!-- Hydration Theme - For water tracking -->
+    <style name="Theme.WellNest.Hydration" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/colorSecondary</item>
+        <item name="colorOnPrimary">@color/colorOnSecondary</item>
+        <item name="colorPrimaryContainer">@color/colorSecondaryLight</item>
+        <item name="colorOnPrimaryContainer">@color/colorSecondaryDark</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorTextPrimary</item>
+    </style>
+    
+    <!-- Night Theme - For evening use -->
+    <style name="Theme.WellNest.Night" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimaryContainer">@color/colorPrimaryLight</item>
+        <item name="android:colorBackground">@color/colorBackgroundDark</item>
+        <item name="colorOnBackground">@color/colorTextPrimaryDark</item>
+        <item name="colorSurface">@color/colorSurfaceDark</item>
+        <item name="colorOnSurface">@color/colorTextPrimaryDark</item>
+    </style>
+    
+    <!-- Mood-specific themes -->
+    <style name="Theme.WellNest.Happy" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/happy_color</item>
+        <item name="colorOnPrimary">@color/colorTextPrimary</item>
+        <item name="colorPrimaryContainer">@color/happy_color</item>
+        <item name="colorOnPrimaryContainer">@color/colorTextPrimary</item>
+    </style>
+    
+    <style name="Theme.WellNest.Sad" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/sad_color</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/sad_color</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimary</item>
+    </style>
+    
+    <style name="Theme.WellNest.Neutral" parent="Theme.WellNest">
+        <item name="colorPrimary">@color/neutral_color</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/neutral_color</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimary</item>
+    </style>
+    
+    <!-- Seasonal themes -->
+    <style name="Theme.WellNest.Spring" parent="Theme.WellNest">
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">#81C784</item>
+        <item name="colorOnPrimaryContainer">#2E7D32</item>
+    </style>
+    
+    <style name="Theme.WellNest.Summer" parent="Theme.WellNest">
+        <item name="colorPrimary">#FF9800</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">#FFB74D</item>
+        <item name="colorOnPrimaryContainer">#E65100</item>
+    </style>
+    
+    <style name="Theme.WellNest.Autumn" parent="Theme.WellNest">
+        <item name="colorPrimary">#FF8A65</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">#FFAB91</item>
+        <item name="colorOnPrimaryContainer">#D84315</item>
+    </style>
+    
+    <style name="Theme.WellNest.Winter" parent="Theme.WellNest">
+        <item name="colorPrimary">#64B5F6</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">#90CAF9</item>
+        <item name="colorOnPrimaryContainer">#1976D2</item>
+    </style>
+    
+    <!-- Accessibility themes -->
+    <style name="Theme.WellNest.HighContrast" parent="Theme.WellNest">
+        <item name="colorPrimary">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#000000</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorOnBackground">#000000</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorOutline">#000000</item>
+        <item name="colorOutlineVariant">#000000</item>
+    </style>
+    
+    <!-- Reduced motion theme -->
+    <style name="Theme.WellNest.ReducedMotion" parent="Theme.WellNest">
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+    </style>
+</resources>
+
+
+
+
+
+

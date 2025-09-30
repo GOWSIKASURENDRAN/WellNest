@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="30dp"
+    android:viewportWidth="60"
+    android:viewportHeight="30">
+    <!-- Decorative vine leaves -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M10,5C12,3 15,3 17,5C19,7 19,10 17,12C15,14 12,14 10,12C8,10 8,7 10,5Z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M25,8C27,6 30,6 32,8C34,10 34,13 32,15C30,17 27,17 25,15C23,13 23,10 25,8Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M40,6C42,4 45,4 47,6C49,8 49,11 47,13C45,15 42,15 40,13C38,11 38,8 40,6Z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M15,15C17,13 20,13 22,15C24,17 24,20 22,22C20,24 17,24 15,22C13,20 13,17 15,15Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M35,18C37,16 40,16 42,18C44,20 44,23 42,25C40,27 37,27 35,25C33,23 33,20 35,18Z" />
+</vector>
+
+
+
+
+
